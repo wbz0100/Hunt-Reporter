@@ -1,4 +1,4 @@
-# Hunt-Reporter
+# Hunt Reporter
 
 <p align="center">
   <img width="327" height="142" alt="스크린샷 2026-12-27 130057" src="https://github.com/user-attachments/assets/3bea9dbd-8b5e-41f3-9d94-e6fa6c003fdd" /><br>

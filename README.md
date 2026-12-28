@@ -16,7 +16,7 @@
 
 <br>
 
-※ 점검 직후엔 작동하지 않을 가능성이 높습니다. (`ACT`, `CACBOT` 업데이트 필요)   
+※ 점검 직후엔 작동하지 않을 가능성이 높습니다. (`Haerubot`에서 `FFXIV_ACT_Plugin`, `OverlayPlugin`, `CACBOT` 업데이트 필요)   
 ※ **인스턴스가 존재하는 맵은 자동 체크가 일시적으로 비활성화 될 수 있습니다.**   
 ※ **[`Advanced Combatant Tracker`](https://ffxivhaeru.tistory.com/notice/21)**[^1]와 **`오버레이 플러그인`**[^2], **`Cacbot`**[^3]이 설치 되어있는 분들이 사용 가능한 오버레이 입니다.
 

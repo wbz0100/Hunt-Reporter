@@ -1,15 +1,18 @@
 # Hunt-Reporter
 
 <p align="center">
-  <img width="327" height="142" alt="스크린샷 2026-12-27 130057" src="https://github.com/user-attachments/assets/3bea9dbd-8b5e-41f3-9d94-e6fa6c003fdd" />
+  <img width="327" height="142" alt="스크린샷 2026-12-27 130057" src="https://github.com/user-attachments/assets/3bea9dbd-8b5e-41f3-9d94-e6fa6c003fdd" /><br>
+  https://hunt.wbz.black/reporter
 </p>
 
 ## 사용 목적
-- 현재 서버 및 인스 확인
-- 보다 정확한 마물의 좌표, 실시간 방향 및 거리, 체력 % 확인
-- 자동 체크를 위한 기록 여부 확인
-
+- 자동 체크를 위한 마물 탐지 및 기록 (**이번 배포의 주 목적**)
+- [선택] 현재 서버 및 인스 확인
+- [선택] 보다 정확한 마물의 좌표, 실시간 방향 및 거리, 체력 % 확인 (**`Cacbot`** 상위 호환)
+  >위치는 저장되지 않습니다.
+  
 > 기존엔 소환 및 토벌 기록용으로 제작했으나, 현재는 `레이더` 및 `자동 체크`를 위한 도구로 전환됐습니다.
+> 필요에 따라 숨겨둘 수 있습니다. (기초 상태에서 `/ㅁㅁ 카드` 만 입력하면 숨겨집니다.)
 
 ※ **인스턴스가 존재하는 맵은 자동 체크가 일시적으로 비활성화 될 수 있습니다.**   
 ※ **[`Advanced Combatant Tracker`](https://ffxivhaeru.tistory.com/notice/21)**[^1]와 **`오버레이 플러그인`**[^2], **`Cacbot`**[^3]이 설치 되어있는 분들이 사용 가능한 오버레이 입니다.
@@ -20,7 +23,7 @@
 1. ACT의 `Plugin` 탭 클릭 후 하위 탭 중 `OverlayPlugin.dll` 클릭
 2. 좌측 하단의 `추가`
 3. 이름 알아보게 설정 후 프리셋은 맨 아래의 `커스텀`, 유형은 `MiniParse`로 선택 후 `확인`
-4. 왼쪽 리스트에서 방금 추가한 오버레이 선택 후 `일반` 의 URL에 `https://wbz0100.github.io/report_logs` 붙여넣기
+4. 왼쪽 리스트에서 방금 추가한 오버레이 선택 후 `일반` 의 URL에 `https://hunt.wbz.black/reporter` 붙여넣기
 5. `개발자 도구 열기` 옆의 `새로고침` 버튼 클릭 후 사용
 
 <br>
